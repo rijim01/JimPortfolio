@@ -56,7 +56,8 @@ The website currently includes:
 
 ### Frontend
 
-* HTML5
+* React
+* Vite
 * CSS3
 * JavaScript
 * Responsive Web Design
@@ -247,145 +248,94 @@ I'm open to:
 ## 📂 Project Structure
 
 ```text
-portfolio/
+protfolio/
 │
-├── index.html
+├── index.html                # Vite entry (fonts, Font Awesome, #root)
+├── vite.config.js
+├── package.json
 │
-├── css/
-│   └── style.css
+├── .github/workflows/
+│   └── deploy.yml            # Builds and deploys to GitHub Pages
 │
-├── js/
-│   └── script.js
-│
-├── assets/
-│   │
-│   ├── profile.jpg
-│   │
-│   ├── projects/
-│   │   ├── eventora.jpg
-│   │   ├── ecommerce.jpg
-│   │   └── backend.jpg
-│   │
-│   └── fundraising/
-│       ├── fundraising-1.jpg
-│       ├── fundraising-2.jpg
-│       └── fundraising-3.jpg
-│
-└── README.md
+└── src/
+    ├── main.jsx              # React entry point
+    ├── App.jsx               # Page layout + back-to-top button
+    │
+    ├── components/           # One component per section
+    │   ├── Navbar.jsx
+    │   ├── Hero.jsx
+    │   ├── About.jsx
+    │   ├── Education.jsx
+    │   ├── TechStack.jsx
+    │   ├── Experience.jsx
+    │   ├── Projects.jsx
+    │   ├── Leadership.jsx
+    │   ├── Impact.jsx
+    │   ├── Achievements.jsx
+    │   ├── Contact.jsx
+    │   ├── Footer.jsx
+    │   └── common.jsx        # Shared Logo, SectionHeading, TagList, ExternalLink
+    │
+    ├── hooks/
+    │   ├── useTypingEffect.js
+    │   ├── useReveal.js      # Scroll-reveal via IntersectionObserver
+    │   └── useScroll.js      # Active nav link + back-to-top visibility
+    │
+    ├── data/
+    │   └── portfolio.jsx     # All section content (edit this to update the site)
+    │
+    ├── assets/               # Images
+    └── styles/
+        └── style.css
 ```
 
 ---
 
 ## ⚙️ Run Locally
 
-Clone the repository:
+Requires **Node.js 20+**.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/rijim01/protfolio.git
+cd protfolio
+npm install
+npm run dev
 ```
 
-Navigate to the project:
+Then open the URL Vite prints (usually `http://localhost:5173`).
+
+Other scripts:
 
 ```bash
-cd YOUR_REPOSITORY
+npm run build     # Production build into dist/
+npm run preview   # Serve the production build locally
 ```
-
-Open the project in Visual Studio Code:
-
-```bash
-code .
-```
-
-You can run the website using **VS Code Live Server** or simply open:
-
-```text
-index.html
-```
-
-in your browser.
 
 ---
 
 ## 🌍 Deploy with GitHub Pages
 
-This portfolio is completely static, so it can be deployed directly using GitHub Pages.
+The site is built with Vite, so GitHub Pages must serve the **build output**, not the repository root.
 
-### 1. Push the project to GitHub
+A workflow at `.github/workflows/deploy.yml` builds and deploys the site on every push to `main`.
 
-```bash
-git init
-git add .
-git commit -m "Initial portfolio website"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-git push -u origin main
-```
+One-time setup:
 
-### 2. Enable GitHub Pages
+1. Go to **Repository → Settings → Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Push to `main` (or run the workflow manually from the **Actions** tab).
 
-Go to:
-
-**Repository → Settings → Pages**
-
-Under **Build and deployment**:
-
-```text
-Source: Deploy from a branch
-Branch: main
-Folder: / (root)
-```
-
-Save the settings.
-
-After deployment, GitHub will provide your live portfolio URL.
+`vite.config.js` uses `base: "./"`, so the build works under `https://rijim01.github.io/protfolio/` without extra configuration.
 
 ---
 
 ## 🎨 Customization
 
-Before publishing, replace the following placeholders with your own information:
+Most content lives in **`src/data/portfolio.jsx`**: navigation, education, experience, projects, leadership, impact, achievements, and contact links.
 
-### Profile Photo
+The About section text is in `src/components/About.jsx`.
 
-```text
-assets/profile.jpg
-```
-
-### Project Images
-
-```text
-assets/projects/
-```
-
-### Fundraising Photos
-
-```text
-assets/fundraising/
-```
-
-### GitHub
-
-Replace:
-
-```html
-https://github.com/
-```
-
-with your actual GitHub profile.
-
-### LinkedIn
-
-Replace:
-
-```html
-https://www.linkedin.com/
-```
-
-with your actual LinkedIn profile.
-
-### Project Links
-
-Replace the `href="#"` project links with the actual repositories or live projects.
+To change an image, replace the file in `src/assets/` or import a new one in `src/data/portfolio.jsx`.
 
 ---
 
