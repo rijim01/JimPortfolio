@@ -78,7 +78,7 @@ export const education = [
       "Engineering degree in Computer Science & Engineering with a focus on software development, computer science fundamentals and technology.",
     details: [
       { label: "CGPA", value: "2.99 / 4.00" },
-      { label: "Academic Period", value: "Feb 2022 — Aug 2026" },
+      { label: "Academic Period", value: "Feb 2022 — Oct 2026" },
     ],
     featured: true,
   },
