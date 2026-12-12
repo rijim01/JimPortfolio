@@ -11,7 +11,7 @@ This portfolio showcases my journey as a **Computer Science & Engineering studen
 ## 🌐 Live Portfolio
 
 🚀 **Visit my portfolio:**
-**[https://rijim01.github.io/protfolio/]**
+**[https://rijim01.github.io/JimPortfolio/]**
 
 Example:
 
@@ -248,7 +248,7 @@ I'm open to:
 ## 📂 Project Structure
 
 ```text
-protfolio/
+JimPortfolio/
 │
 ├── index.html                # Vite entry (fonts, Font Awesome, #root)
 ├── vite.config.js
@@ -296,8 +296,8 @@ protfolio/
 Requires **Node.js 20+**.
 
 ```bash
-git clone https://github.com/rijim01/protfolio.git
-cd protfolio
+git clone https://github.com/rijim01/JimPortfolio.git
+cd JimPortfolio
 npm install
 npm run dev
 ```
@@ -325,7 +325,7 @@ One-time setup:
 2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 3. Push to `main` (or run the workflow manually from the **Actions** tab).
 
-`vite.config.js` uses `base: "./"`, so the build works under `https://rijim01.github.io/protfolio/` without extra configuration.
+`vite.config.js` uses `base: "./"`, so the build works under `https://rijim01.github.io/JimPortfolio/` without extra configuration.
 
 ---
 

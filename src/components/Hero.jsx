@@ -1,4 +1,5 @@
 import profileImage from "../assets/protfolio.png";
+import cvFile from "../assets/Rafiul-Islam-Jim_CV.pdf";
 import { socialLinks, typingWords, WHATSAPP_URL } from "../data/portfolio";
 import useTypingEffect from "../hooks/useTypingEffect";
 import { ExternalLink } from "./common";
@@ -41,6 +42,14 @@ export default function Hero() {
           <div className="hero-buttons">
             <a href="#projects" className="btn btn-primary">
               Explore My Work <span>↗</span>
+            </a>
+
+            <a
+              href={cvFile}
+              download="Rafiul-Islam-Jim_CV.pdf"
+              className="btn btn-secondary"
+            >
+              <i className="fa-solid fa-download"></i> Download CV
             </a>
 
             <ExternalLink

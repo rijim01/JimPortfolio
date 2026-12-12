@@ -120,7 +120,7 @@ export const skillGroups = [
       "React",
       "NestJS",
       "Typescript",
-      "PostreSQL",
+      "PostgreSQL",
       "Redis",
       "Docker",
     ],
@@ -339,7 +339,7 @@ export const impact = [
     image: gaza,
     alt: "Volunteer initiative",
     badge: "FUNDRAISING",
-    category: "UMANITARIAN FUNDRAISING",
+    category: "HUMANITARIAN FUNDRAISING",
     title: "Humanitarian Initiative",
     description: (
       <>
@@ -361,7 +361,7 @@ export const achievements = [
   },
   {
     title: "English Speaking",
-    description: "teach programming online to a Class 8 student in the USA.",
+    description: "Teach programming online to a Class 8 student in the USA.",
   },
   {
     title: "Leadership",
