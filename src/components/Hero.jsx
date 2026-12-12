@@ -24,7 +24,7 @@ export default function Hero() {
             Rafiul Islam <span>Jim.</span>
           </h1>
 
-          <h2>Technical Marketing Executive & Community Builder</h2>
+          <h2>Tech-Savvy SaaS Growth & Business Development Professional</h2>
 
           <p className="hero-typing" aria-hidden="true">
             <span className="typing-text">{typedText}</span>
@@ -66,7 +66,7 @@ export default function Hero() {
                 <a key={label} href={href} aria-label={label} title={label}>
                   <i className={icon}></i>
                 </a>
-              )
+              ),
             )}
           </div>
         </div>
